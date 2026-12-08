@@ -1,0 +1,24 @@
+---
+import {t} from '../i18n'; 
+const {lang} = Astro.props; 
+const c = t(lang);
+---
+<section id="limitacoes" class="section">
+  <header class="section-head">
+    <span class="num">06</span>
+    <h2>{c.limits}</h2>
+  </header>
+  <div class="grid-auto" style="--min: 240px">
+    {c.lim.map(([h, d]) => (
+      <div>
+        <b>◇ {h}</b>
+        <p>{d}</p>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  b {
+    font-weight: 700;
+  }
+</style>

@@ -1,0 +1,13 @@
+---
+import Base from "../../layouts/Base.astro";
+import { t, type Lang } from "../../i18n";
+export function getStaticPaths() {
+    return [{ params: { lang: "pt" } }, { params: { lang: "en" } }];
+}
+const lang = Astro.params.lang as Lang;
+const c = t(lang);
+---
+
+<Base lang={lang} title={c.title} description={c.subtitle}>
+    <!-- <Header lang={lang} /> <Hero lang={lang} /> ... -->
+</Base>

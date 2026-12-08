@@ -1,0 +1,12 @@
+/* Material textures for the 3D case layers, copied from the design.
+   Apply to .layer elements in order (l0 = copper core ... l5 = velcro flap). */
+.l0 { background: radial-gradient(rgba(0,0,0,.22) 1px, transparent 1.6px) 0 0 / 5px 5px, #B87333; }          /* CAM. A  copper sheet */
+.l1,
+.l2 { background: repeating-linear-gradient(0deg, #8A9096 0 1px, transparent 1px 6px),
+                  repeating-linear-gradient(90deg, #8A9096 0 1px, transparent 1px 6px),
+                  rgba(160,165,170,.28); }                                                                     /* CAM. B1/B2  steel mesh */
+.l3 { background: repeating-linear-gradient(45deg, rgba(255,255,255,.18) 0 2px, transparent 2px 5px),
+                  repeating-linear-gradient(-45deg, rgba(0,0,0,.18) 0 2px, transparent 2px 5px), #9C7A5B; }  /* CAM. C  Cu-Ni fabric */
+.l4 { background: radial-gradient(rgba(255,255,255,.22) 1px, transparent 1.6px) 0 0 / 4px 4px, #3B3B3E; }    /* CAM. D  extra anti-RF */
+.l5 { top: 0; height: 30%;
+      background: repeating-linear-gradient(90deg, rgba(255,255,255,.16) 0 1px, transparent 1px 3px), #2A2A2C; } /* FECH.  velcro flap */

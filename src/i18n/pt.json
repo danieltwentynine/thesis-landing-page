@@ -1,0 +1,118 @@
+{
+  "navLabel": "Seções",
+  "nav1": "Resumo",
+  "nav2": "Protótipo",
+  "nav3": "Método",
+  "nav5": "Resultados",
+  "themeLabel": "Alternar modo escuro",
+  "eyebrow": "TCC № DMC-2026 — Arquivo aberto",
+  "title": "Análise da Eficácia de Blindagem Eletromagnética Passiva para Proteção de Dispositivos Móveis e Sensores",
+  "subtitle": "Blindagem passiva de dispositivos móveis no Wi-Fi de 2,4 GHz.",
+  "mAuthor": "AUTOR",
+  "mAdv": "ORIENTAÇÃO",
+  "mInst": "INSTITUIÇÃO",
+  "inst": "UNASP — Campus Hortolândia · Engenharia de Computação",
+  "ctaRead": "Ler o artigo completo",
+  "ctaResults": "Resultados",
+  "fig0": "Sinal de 2,4 GHz e a capa blindada (ilustrativo, não são dados)",
+  "fig0Alt": "Ilustração pontilhada: frentes de onda de 2,4 GHz chegam pela esquerda e são contidas pela capa blindada do celular",
+  "statsLabel": "Parâmetros do estudo",
+  "sFreq": "FREQUÊNCIA",
+  "sFreqD": "Faixa Wi-Fi estudada",
+  "sLam": "COMPRIMENTO DE ONDA",
+  "sCond": "CONDIÇÕES",
+  "sProto": "PROTÓTIPO",
+  "sProtoD": "Capa multicamada",
+  "contents": "Sumário",
+  "downloadPdf": "Baixar o PDF completo",
+  "toc": [
+    ["Resumo", "◇ Objetivo\n◇ Síntese"],
+    ["Protótipo", "◇ Camadas\n◇ Modelo 3D"],
+    ["Método", "◇ Condições\n◇ Montagem\n◇ Ensaios"],
+    ["Fundamentos", "◇ Profundidade de pele\n◇ Aberturas\n◇ Faraday"],
+    ["Resultados", "◇ RSSI\n◇ Limiar de associação"],
+    ["Limitações", "◇ Proxy RSSI\n◇ Instrumentação"]
+  ],
+  "abs1": "Este trabalho avalia a eficácia de uma blindagem eletromagnética passiva, construída com materiais condutores, na atenuação do sinal Wi-Fi de 2,4 GHz recebido por um smartphone. Um protótipo de capa multicamada foi comparado a duas condições: o aparelho sem blindagem (REF) e envolto em uma chapa de cobre aberta nas bordas (COBRE).",
+  "abs2": "A intensidade do sinal foi medida por RSSI, como aproximação prática da eficácia de blindagem, complementada por testes de limiar de associação à rede. [PREENCHER: principal resultado e conclusão, conforme o artigo.]",
+  "protoTitle": "O protótipo",
+  "protoLead": "Uma capa de celular em camadas, pensada para “esconder” o aparelho do sinal de 2,4 GHz.",
+  "layers": [
+    "Chapa de cobre (núcleo)",
+    "Malha fina de aço",
+    "Malha fina de aço",
+    "Tecido anti-RF Cu-Ni",
+    "Camada anti-RF adicional",
+    "Aba com velcro anti-RF"
+  ],
+  "protoNote": "A sobreposição condutora no fechamento é o ponto crítico: frestas são a principal via de vazamento.",
+  "fig1": "Modelo da capa multicamada (ilustrativo)",
+  "fig1Alt": "Modelo 3D girando com as camadas do protótipo empilhadas",
+  "viewLabel": "Modelo 3D · ordem ilustrativa",
+  "explode": "Montar",
+  "assemble": "Explodir",
+  "pause": "Pausar",
+  "play": "Girar",
+  "conds": [
+    ["Sem blindagem", "Aparelho exposto — linha de base."],
+    ["Protótipo multicamada", "Aparelho dentro da capa fechada."],
+    ["Chapa de cobre aberta", "Cobre dobrado, aberto em cima e embaixo."]
+  ],
+  "setup": "MONTAGEM",
+  "sRx": "Receptor",
+  "sTx": "Fonte 2,4 GHz",
+  "sTxV": "Roteador D-Link DI-524",
+  "sLog": "Registro de RSSI",
+  "tests": "ENSAIOS",
+  "test1h": "1. RSSI por condição.",
+  "test1": "Intensidade do sinal recebido nas três condições.",
+  "test2h": "2. Limiar de associação.",
+  "test2": "Afastamento do roteador e inserção no protótipo, observando quando a conexão cai.",
+  "theory": "Fundamentos",
+  "th": [
+    [
+      "Profundidade de pele",
+      "Para o cobre a 2,4 GHz, δ ≈ 1,3 µm (valor teórico calculado): mesmo folhas finas superam várias profundidades de pele."
+    ],
+    [
+      "Aberturas críticas",
+      "A razão entre abertura e comprimento de onda define se frestas e malhas comprometem a blindagem."
+    ],
+    [
+      "Princípio",
+      "Um invólucro condutor contínuo atenua campos externos por reflexão e absorção. Referência formal: IEEE Std 299-2006."
+    ]
+  ],
+  "faraday": "Gaiola de Faraday",
+  "apert": "λ/20 ≈ 6 mm · λ/50 ≈ 2,5 mm",
+  "colCond": "CONDIÇÃO",
+  "colRssi": "RSSI MÉDIO (dBm)",
+  "colDelta": "Δ VS. REF (dB)",
+  "colLink": "CONEXÃO",
+  "fill": "[PREENCHER]",
+  "tab1": "RSSI por condição",
+  "chartPh": "[GRÁFICO DO ARTIGO]",
+  "chartAlt": "Espaço reservado para o gráfico de resultados",
+  "fig2": "[PREENCHER legenda]",
+  "quote": "“[PREENCHER: frase-síntese do principal achado.]”",
+  "threshold": "Limiar de associação: [PREENCHER — resultado dos testes de afastamento e inserção].",
+  "limits": "Limitações",
+  "lim": [
+    [
+      "RSSI como proxy",
+      "Não equivale à medição formal de SE da IEEE Std 299-2006."
+    ],
+    [
+      "Sem câmara blindada",
+      "Sem câmara nem VNA, os resultados são comparativos, não absolutos."
+    ],
+    ["Continuidade elétrica", "Não verificada instrumentalmente."],
+    ["Especificações", "Dados dos materiais vêm dos fornecedores."]
+  ],
+  "bandEyebrow": "Documento completo",
+  "bandTitle": "Leia o trabalho na íntegra",
+  "bandText": "Fundamentação, metodologia, resultados e discussão completos, com referências em ABNT.",
+  "openPdf": "Abrir PDF",
+  "refs": "Referências principais",
+  "backTop": "Voltar ao topo"
+}

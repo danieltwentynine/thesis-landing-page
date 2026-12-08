@@ -1,0 +1,118 @@
+{
+  "navLabel": "Sections",
+  "nav1": "Abstract",
+  "nav2": "Prototype",
+  "nav3": "Method",
+  "nav5": "Results",
+  "themeLabel": "Toggle dark mode",
+  "eyebrow": "Thesis № DMC-2026 — Open file",
+  "title": "Effectiveness of Passive Electromagnetic Shielding for Protecting Mobile Devices and Sensors",
+  "subtitle": "Passive shielding of mobile devices at 2.4 GHz Wi-Fi. Undergraduate thesis, written in Portuguese.",
+  "mAuthor": "AUTHOR",
+  "mAdv": "ADVISORS",
+  "mInst": "INSTITUTION",
+  "inst": "UNASP — Hortolândia Campus · Computer Engineering",
+  "ctaRead": "Read the full article",
+  "ctaResults": "Results",
+  "fig0": "2.4 GHz signal and the shielded case (illustrative, not data)",
+  "fig0Alt": "Stippled illustration: 2.4 GHz wavefronts arrive from the left and are contained by the shielded phone case",
+  "statsLabel": "Study parameters",
+  "sFreq": "FREQUENCY",
+  "sFreqD": "Wi-Fi band studied",
+  "sLam": "WAVELENGTH",
+  "sCond": "CONDITIONS",
+  "sProto": "PROTOTYPE",
+  "sProtoD": "Multilayer case",
+  "contents": "Contents",
+  "downloadPdf": "Download the full PDF",
+  "toc": [
+    ["Abstract", "◇ Goal\n◇ Summary"],
+    ["Prototype", "◇ Layers\n◇ 3D model"],
+    ["Method", "◇ Conditions\n◇ Setup\n◇ Tests"],
+    ["Theory", "◇ Skin depth\n◇ Apertures\n◇ Faraday"],
+    ["Results", "◇ RSSI\n◇ Association threshold"],
+    ["Limitations", "◇ RSSI proxy\n◇ Instrumentation"]
+  ],
+  "abs1": "This work evaluates the effectiveness of passive electromagnetic shielding, built from conductive materials, in attenuating the 2.4 GHz Wi-Fi signal received by a smartphone. A multilayer case prototype was compared against two conditions: the unshielded device (REF) and the device wrapped in a copper sheet left open at its edges (COBRE).",
+  "abs2": "Signal strength was measured via RSSI as a practical proxy for shielding effectiveness, complemented by network association-threshold tests. [FILL IN: main finding and conclusion, as in the article.]",
+  "protoTitle": "The prototype",
+  "protoLead": "A layered phone case designed to “hide” the device from the 2.4 GHz signal.",
+  "layers": [
+    "Copper sheet (core)",
+    "Thin steel mesh",
+    "Thin steel mesh",
+    "Cu-Ni anti-RF fabric",
+    "Additional anti-RF layer",
+    "Anti-RF Velcro flap"
+  ],
+  "protoNote": "Conductive overlap at the closure is the critical point: gaps are the main leakage path.",
+  "fig1": "Multilayer case model (illustrative)",
+  "fig1Alt": "Rotating 3D model with the prototype layers stacked",
+  "viewLabel": "3D model · illustrative layer order",
+  "explode": "Assemble",
+  "assemble": "Explode",
+  "pause": "Pause",
+  "play": "Rotate",
+  "conds": [
+    ["Unshielded", "Exposed device — baseline."],
+    ["Multilayer prototype", "Device inside the closed case."],
+    ["Open copper sheet", "Folded copper, open at top and bottom."]
+  ],
+  "setup": "SETUP",
+  "sRx": "Receiver",
+  "sTx": "2.4 GHz source",
+  "sTxV": "D-Link DI-524 router",
+  "sLog": "RSSI logging",
+  "tests": "TESTS",
+  "test1h": "1. RSSI per condition.",
+  "test1": "Received signal strength in each of the three conditions.",
+  "test2h": "2. Association threshold.",
+  "test2": "Walking away from the router and inserting the phone into the prototype, noting when the link drops.",
+  "theory": "Theory",
+  "th": [
+    [
+      "Skin depth",
+      "For copper at 2.4 GHz, δ ≈ 1.3 µm (calculated theoretical value): even thin sheets exceed several skin depths."
+    ],
+    [
+      "Critical apertures",
+      "The aperture-to-wavelength ratio determines whether gaps and meshes compromise the shield."
+    ],
+    [
+      "Principle",
+      "A continuous conductive enclosure attenuates external fields by reflection and absorption. Formal reference: IEEE Std 299-2006."
+    ]
+  ],
+  "faraday": "Faraday cage",
+  "apert": "λ/20 ≈ 6 mm · λ/50 ≈ 2.5 mm",
+  "colCond": "CONDITION",
+  "colRssi": "MEAN RSSI (dBm)",
+  "colDelta": "Δ VS. REF (dB)",
+  "colLink": "LINK",
+  "fill": "[FILL IN]",
+  "tab1": "RSSI per condition",
+  "chartPh": "[ARTICLE CHART]",
+  "chartAlt": "Placeholder for the results chart",
+  "fig2": "[FILL IN caption]",
+  "quote": "“[FILL IN: one-line summary of the main finding.]”",
+  "threshold": "Association threshold: [FILL IN — walk-away and insertion test results].",
+  "limits": "Limitations",
+  "lim": [
+    [
+      "RSSI as a proxy",
+      "Not equivalent to the formal SE measurement in IEEE Std 299-2006."
+    ],
+    [
+      "No shielded chamber",
+      "Without a chamber or VNA, results are comparative, not absolute."
+    ],
+    ["Electrical continuity", "Not instrumentally verified."],
+    ["Specifications", "Material data comes from vendors."]
+  ],
+  "bandEyebrow": "Full document",
+  "bandTitle": "Read the complete thesis",
+  "bandText": "Full background, method, results and discussion, with ABNT references. The paper is in Portuguese.",
+  "openPdf": "Open PDF",
+  "refs": "Key sources",
+  "backTop": "Back to top"
+}
